@@ -1,0 +1,42 @@
+# Исходный архив, извлечённые данные, таблицы с идентификаторами
+zen_dataset/
+data/
+*.gz
+*.tar
+*.zip
+*.csv
+*.parquet
+*.jsonl
+*.feather
+
+# Кеш обработки, массивы и веса
+.cache/
+.cache_data/
+.cache_models/
+catboost_info/
+*.cbm
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.mmap
+*.safetensors
+
+# Среда Python и временные файлы
+.env
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.py[cod]
+*.nbi
+*.nbc
+*.log
+.DS_Store
+Thumbs.db
